@@ -17,7 +17,7 @@ func main() {
 	f.VersionLine("v1")
 	f.X25519(testkit.TestX25519Recipient)
 	f.ArgsLine("stanza")
-	f.Body(bytes.Repeat([]byte("A"), 48))
+	f.Body(bytes.Repeat([]byte("A"), 48*2))
 	f.HMAC()
 	f.Payload("age")
 	f.Generate()
